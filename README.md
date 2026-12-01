@@ -15,6 +15,8 @@ The tree tells apart words that were **inherited** (true cognates) and words tha
 Open `index.html` in a browser. There's no build step, server or install.
 An internet connection is only needed for the web fonts. Without one, the page falls back to system fonts.
 
+**If you want the full version, don't just download index.html and open it! Clone the repo and start the server. Currently not deployed yet, so feel free to experiment on your own server.**
+
 ## Phase 0 features
 
 ### Search
